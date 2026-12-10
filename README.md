@@ -21,6 +21,10 @@ $ appjail oci run -Pd \
 * `ttyd_from` (default: `ghcr.io/appjail-makejails/ttyd`): Location of OCI image. See also [OCI Configuration](#oci-configuration).
 * `ttyd_tag` (default: `latest`): OCI image tag. See also [OCI Configuration](#oci-configuration).
 
+### Environment (OCI image)
+
+* `TTYD_PASSWORD` (optional): Password for the web terminal login
+* `TTYD_USERNAME` (default: `admin`): User name for the web terminal login
 
 ## OCI Configuration
 

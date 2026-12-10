@@ -1,0 +1,28 @@
+services:
+  ttyd:
+    image: ghcr.io/appjail-makejails/ttyd:15.1
+    restart: unless-stopped
+    ports:
+      - 7681:7681/tcp
+    environment:
+      TTYD_PASSWORD: ""
+      TTYD_USERNAME: admin
+x-daemonless:
+  title: ttyd
+  description: ttyd is a simple command-line tool for sharing terminal over the web.
+  category: DevOps
+  upstream_url: https://github.com/tsl0922/ttyd
+  web_url: https://tsl0922.github.io/ttyd
+  appjail: true
+  docs:
+    ports:
+      "7681": Web UI
+    env:
+      TTYD_PASSWORD:
+        desc: Password for the web terminal login
+        type: secret
+        level: primary
+        format: base64
+      TTYD_USERNAME:
+        desc: User name for the web terminal login
+        level: primary
