@@ -4,7 +4,7 @@ ttyd is a simple command-line tool for sharing terminal over the web.
 
 tsl0922.github.io/ttyd
 
-<img src="https://camo.githubusercontent.com/3908adef643dea90209bb3d2bdb7b2314d2fee3804576b8aa11c88f381e4cbca/68747470733a2f2f692e6962622e636f2f53773648486a432f53637265656e73686f742d32303234303932352d3138303131312d42726176652e6a7067" width="30%" height="auto" alt="ttyd logo">
+<img src="https://raw.githubusercontent.com/tsl0922/ttyd/main/screenshot.gif" width="30%" height="auto" alt="ttyd logo">
 
 ## How to use this Makejail
 
