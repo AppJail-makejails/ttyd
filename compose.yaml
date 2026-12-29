@@ -1,6 +1,6 @@
 services:
   ttyd:
-    image: ghcr.io/appjail-makejails/ttyd:15.1
+    image: ghcr.io/appjail-makejails/ttyd:15.2
     restart: unless-stopped
     ports:
       - 7681:7681/tcp
